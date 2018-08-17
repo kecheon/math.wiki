@@ -15,14 +15,16 @@
 ## 3. 합성수(Composite numbers)
 솟수의 곱으로 나타낼 수 있는 수(4 = 2 X 2, 6 = 2 X 3)
 
-# 사용한 Python 개념과 statements
-## 1. def
-## 2. type
-## 3. print
-## 4. if else
-## 5. return
-## 6. assert
-## 7. range
-## 8. for
-## 9. list
-## 10. set
+# 사용한 Python 개념과 statements, functions
+## 0. True, False
+## 1. variable
+## 2. def(function)
+## 3. type
+## 4. print
+## 5. if else
+## 6. return
+## 7. assert
+## 8. range
+## 9. for
+## 10. list
+## 11. set
