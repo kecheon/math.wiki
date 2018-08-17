@@ -1,5 +1,5 @@
 # 정의
-## 1. 자연수(Natural number)
+## 자연수(Natural number)
 사물을 셀 때 사용하는 수. 1, 2, 3, ...
 양의 정수
 
