@@ -15,7 +15,7 @@
 ## 3. 합성수(Composite numbers)
 솟수의 곱으로 나타낼 수 있는 수(4 = 2 X 2, 6 = 2 X 3)
 
-# 사용한 Python statements
+# 사용한 Python 개념과 statements
 ## 1. def
 ## 2. type
 ## 3. print
