@@ -3,7 +3,7 @@
 * Python의 몇몇 statement를 활용해서 코드를 작성하고 실행해 보기를 체험
 * pytest를 활용하여 코딩을 쉽게 하기 체험
 
-# 수학 정의
+# 사용한 수학 정의
 ## 1. 자연수(Natural numbers)
 사물을 셀 때 사용하는 수. 1, 2, 3, ...
 
@@ -15,7 +15,7 @@
 ## 3. 합성수(Composite numbers)
 솟수의 곱으로 나타낼 수 있는 수(4 = 2 X 2, 6 = 2 X 3)
 
-# Python statements
+# 사용한 Python statements
 ## 1. def
 ## 2. type
 ## 3. print
