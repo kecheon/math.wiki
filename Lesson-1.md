@@ -9,3 +9,15 @@
 
 ## 합성수(Composite numbers)
 솟수의 곱으로 나타낼 수 있는 수(4 = 2 X 2, 6 = 2 X 3)
+
+# Python statement
+## def
+## type
+## print
+## if else
+## return
+## assert
+## range
+## for
+## list
+## set
