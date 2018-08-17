@@ -1,6 +1,7 @@
 # 정의
 ## 자연수(Natural numbers)
 사물을 셀 때 사용하는 수. 1, 2, 3, ...
+
 양의 정수
 
 ## 솟수(Prime numbers)
