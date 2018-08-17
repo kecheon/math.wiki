@@ -1,10 +1,10 @@
 # 정의
-## 자연수(Natural number)
+## 자연수(Natural numbers)
 사물을 셀 때 사용하는 수. 1, 2, 3, ...
 양의 정수
 
-## 솟수(Prime number)
+## 솟수(Prime numbers)
 1과 자기 자신으로만 나눌 수 있고, 그 이외의 다른 자연수로는 나눌 수 없는 자연수(2, 3, 5, 7, 11, 13, 17, ...)
 
-## 합성수(Composite number)
-솟수의 곱으로 나타낼 수 있는 수(4 = 2 X 2)
+## 합성수(Composite numbers)
+솟수의 곱으로 나타낼 수 있는 수(4 = 2 X 2, 6 = 2 X 3)
