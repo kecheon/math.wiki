@@ -4,3 +4,14 @@
 * pytest 설치: 
 Windows 사용자는 PowerShell, 맥 사용자는 Terminal에서 Shell에서 "python -m pip install pytest"
 
+# 코딩에 필요한 개념
+## 1. 변수(Variable)
+변수는 값을 담는 그릇이다
+담는 방법  x라는 변수에 1 이란 값을 담고 싶다면
+x = 1
+## 2. 함수(Function)
+함수란 말 그대로 기능 또는 함 속에 담겨있는 수이다
+꺼내는 방법은 함수를 실행하면 된다.
+실행 방법: function_name()
+## 3. assert
+뭔지 확인할 때 쓰는 Python statement
