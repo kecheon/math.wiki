@@ -4,7 +4,7 @@
 * pytest 설치: 
 Windows 사용자는 PowerShell, 맥 사용자는 Terminal에서 Shell에서 "python -m pip install pytest"
 
-# 코딩에 필요한 개념
+# Lesson0의 코딩에 필요한 개념
 ## 1. 변수(Variable)
 변수는 값을 담는 그릇이다
 담는 방법  x라는 변수에 1 이란 값을 담고 싶다면
