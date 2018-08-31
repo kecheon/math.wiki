@@ -20,5 +20,5 @@ Windows 사용자는 PowerShell, 맥 사용자는 Terminal에서 Shell에서 "py
 ## 3. assert
 뭔지 확인할 때 쓰는 Python statement
 
-## equal operator(==)
+## 4. equal operator(==)
 `x == 1` _means x equals to 1_
