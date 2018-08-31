@@ -14,8 +14,7 @@ Windows 사용자는 PowerShell, 맥 사용자는 Terminal에서 Shell에서 "py
 함수란 말 그대로 기능 또는 함 속에 담겨있는 수이다
 꺼내는 방법은 함수를 실행하면 된다.
 
-정의 방법: 
-`def function_name():`
+정의 방법: `def function_name():`
 
 실행 방법: `function_name()`
 ## 3. assert
