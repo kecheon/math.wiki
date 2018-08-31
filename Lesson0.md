@@ -1,5 +1,11 @@
 # 코딩을 시작하기 전에 할 일
 * Python 설치(이 lesson에서는 2.7 버전을 사용합니다)
+
+맥 사용자는 따로 설치할 필요가 없을 겁니다.
+
+윈도우즈 사용자는 PowerShell을 실행시킨 다음 
+`python --version`
+을 입력해 보시면 Python의 설치 여부를 알 수 있습니다.
 * 편집기 설치(Visual Studio Code)
 * pytest 설치: 
 Windows 사용자는 PowerShell, 맥 사용자는 Terminal에서 Shell에서 "python -m pip install pytest"
