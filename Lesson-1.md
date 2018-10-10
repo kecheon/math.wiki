@@ -51,7 +51,8 @@
             the numbers remaining not marked in the list are
             all the primes below n.
     """
-
+`
+`def seive():
     numbers = range(2, 100)  # numbers = [2, 3, 4, ..., 99]
     marked = []
     composites = []
