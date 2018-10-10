@@ -30,9 +30,9 @@
 ## 11. set
 
 # 에스테라토스테네스의 체를 함수로 구현한 예입니다.
-`
-def sieve(n):
-    '''
+
+`def sieve(n):
+    """
     A prime number is a natural number that has
     exactly two distinct natural number divisors: 1 and itself.
     To find all the prime numbers less than or equal to a given integer n
@@ -50,9 +50,8 @@ def sieve(n):
         5. When the algorithm terminates,
             the numbers remaining not marked in the list are
             all the primes below n.
-    '''
-`
-`
+    """
+
     numbers = range(2, 100)  # numbers = [2, 3, 4, ..., 99]
     marked = []
     composites = []
